@@ -6,8 +6,8 @@ This is what I found doing my research through the game disassembly:
 | $7E0048 | 2 bytes | Player 1 Controller (First Frame) |
 | $7E004A | 2 bytes | Player 2 Controller |
 | $7E004E | 2 bytes | Player 2 Controller (First Frame) |
-| $7E00A0 | 1 byte | "Gamemode" |
-| $7E00A2 | 3 bytes | "Load Status": Used by the game for load routines |
+| $7E00A0 | 1 byte | "Gamemode?" |
+| $7E00A2 | 1 byte | "Load Status?": Used by the game for load routines |
 | $7E00AB | 1 byte | Pause Status |
 | $7E00B7 | 1 byte | Room/Level ID currently loaded  |
 | $7E00F0 | 1 byte | In-Game Timer: Frames (Hexadecimal) |
